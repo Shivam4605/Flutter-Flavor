@@ -7,37 +7,7 @@ firebase login
 firebase projects:list
 
 flutter pub add firebase_core
+
 flutter pub add firebase_auth
+
 flutter pub add cloud_firestore
-
-android {
-
-    // Keep existing namespace and SDK configurations.
-
-    defaultConfig {
-        applicationId = "com.example.my_app"
-
-        // Keep existing default configurations.
-    }
-
-    flavorDimensions += "environment"
-
-    productFlavors {
-      
-        create("dev") {
-            dimension = "environment"
-            applicationIdSuffix = ".dev"
-            versionNameSuffix = "-dev"
-        }
-
-        create("staging") {
-            dimension = "environment"
-            applicationIdSuffix = ".staging"
-            versionNameSuffix = "-staging"
-        }
-
-        create("prod") {
-            dimension = "environment"
-        }
-    }
-}
