@@ -1,0 +1,9 @@
+flutter:
+  uses-material-design: true
+  default-flavor: dev
+
+
+  flutter run --profile --flavor --dev
+  flutter run --profile --flavor --staging
+  flutter run --profile --flavor --prod
+   
