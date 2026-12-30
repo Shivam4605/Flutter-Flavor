@@ -1,1 +1,11 @@
+Path for the google-services.json files : android/app/src/
+
+create the folder for Development Environment
+/dev/google-services.json
+
+create the folder for Staging Environment
+/staging/google-services.json
+
+create the folder for Production Environment
+/prod/google-services.json
 
