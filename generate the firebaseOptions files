@@ -1,0 +1,12 @@
+
+Command for the Developement Enviroment
+flutterfire configure --project=YOUR_DEV_PROJECT_ID --platforms=android --android-package-name=com.example.my_app.dev --out=lib/firebase/firebase_options_dev.dart --android-out=android/app/src/dev/google-services.json
+
+
+
+Command for the Staging Enviroment
+flutterfire configure --project=YOUR_STAGING_PROJECT_ID --platforms=android --android-package-name=com.example.my_app.staging --out=lib/firebase/firebase_options_staging.dart --android-out=android/app/src/staging/google-services.json
+
+
+Command for the Production Enviroment
+flutterfire configure --project=YOUR_PROD_PROJECT_ID --platforms=android --android-package-name=com.example.my_app --out=lib/firebase/firebase_options_prod.dart --android-out=android/app/src/prod/google-services.json
