@@ -7,3 +7,23 @@ flutter:
   flutter run --profile --flavor --staging
   flutter run --profile --flavor --prod
    
+To stop Gradle processes on Windows:
+  cd android
+  .\gradlew --stop
+  cd ..
+
+flutter clean
+flutter pub get
+flutter run --flavor dev
+
+Production best practices
+- Maintain separate Firebase projects for each environment.
+- Keep development as the default flavor.
+- Use unique application IDs for development and staging.
+- Never use production data for development testing.
+- Configure Firebase Security Rules independently for each project.
+- Verify the Firebase project ID before testing.
+- Register appropriate SHA-1 and SHA-256 fingerprints for services that require them.
+- Never commit service account private keys, signing keystores, passwords or backend secrets to GitHub.
+- Configure environment-specific logging, crash reporting and API endpoints.
+- Use CI/CD pipelines for environment-specific builds.
