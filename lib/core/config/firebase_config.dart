@@ -22,3 +22,14 @@ class FirebaseConfig {
     }
   }
 }
+
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp(
+    options: FirebaseConfig.options,
+  );
+
+  runApp(const MyApp());
+}
